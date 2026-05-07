@@ -131,3 +131,4 @@ C:\Users\tee\Desktop\ProductApi\obj\Debug\net9.0\refint\ProductApi.dll
 C:\Users\tee\Desktop\ProductApi\obj\Debug\net9.0\ProductApi.pdb
 C:\Users\tee\Desktop\ProductApi\obj\Debug\net9.0\ProductApi.genruntimeconfig.cache
 C:\Users\tee\Desktop\ProductApi\obj\Debug\net9.0\ref\ProductApi.dll
+C:\Users\tee\Desktop\ProductApi\obj\Debug\net9.0\ProductApi.sourcelink.json
